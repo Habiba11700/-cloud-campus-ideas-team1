@@ -1,7 +1,8 @@
 # Course Materials Cloud Space
 
 ## Problem
-TBD
+
+University course materials are often shared across different platforms, such as WhatsApp groups, Telegram channels and emails. This makes it difficult for students to find the required files and know which version is the latest.
 
 ## Proposed Idea
 - A shared cloud space where each course has its own folder
@@ -15,4 +16,7 @@ TBD
 - Instructors and teaching assistants
 
 ## Benefits
-TBD
+
+- Easy Access: Students can access course materials anytime and from any device.
+- Better Organization: All course files are organized in one place according to each course and week.
+- Time Saving: Students can find the required materials quickly without searching through different platforms.
